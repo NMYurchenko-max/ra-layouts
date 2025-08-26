@@ -1,0 +1,23 @@
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-info__name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.product-info__color {
+  font-size: 14px;
+  color: #666;
+}
+
+.product-info__price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #2c5aa0;
+}

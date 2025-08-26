@@ -1,0 +1,70 @@
+/* Стили для переключателя вида */
+.icon-switch {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+  padding: 0 20px;
+}
+
+/* Кнопка переключателя */
+.icon-switch__button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Эффект при наведении на кнопку */
+.icon-switch__button:hover {
+  background: #357abd;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Активное состояние кнопки */
+.icon-switch__button:active {
+  background: #2c5aa0;
+  transform: scale(0.95);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Material Icon внутри кнопки */
+.icon-switch__button .material-icons {
+  font-size: 24px;
+}
+
+/* Анимация переключения */
+@keyframes switchAnimation {
+  0% { transform: rotate(0deg); }
+  50% { transform: rotate(180deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.icon-switch__button:active .material-icons {
+  animation: switchAnimation 0.6s ease;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .icon-switch {
+    justify-content: center;
+    margin-bottom: 16px;
+  }
+  
+  .icon-switch__button {
+    width: 44px;
+    height: 44px;
+  }
+  
+  .icon-switch__button .material-icons {
+    font-size: 22px;
+  }
+}

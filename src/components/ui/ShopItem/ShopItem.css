@@ -1,0 +1,111 @@
+/* Стили для элемента товара в списке */
+.shop-item {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 8px;
+  transition: box-shadow 0.2s ease;
+}
+
+/* Эффект при наведении на элемент списка */
+.shop-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Контейнер для изображения товара */
+.shop-item__image-container {
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+  margin-right: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Изображение товара */
+.shop-item__image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+/* Контейнер с основной информацией */
+.shop-item__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-right: 16px;
+}
+
+/* Название товара */
+.shop-item__title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  color: #333;
+}
+
+/* Цвет товара */
+.shop-item__color {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Цена товара */
+.shop-item__price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2c5aa0;
+  margin-right: 16px;
+  min-width: 60px;
+  text-align: right;
+}
+
+/* Кнопка добавления в корзину */
+.shop-item__button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+}
+
+/* Эффект при наведении на кнопку */
+.shop-item__button:hover {
+  background: #357abd;
+}
+
+/* Активное состояние кнопки */
+.shop-item__button:active {
+  background: #2c5aa0;
+  transform: translateY(1px);
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .shop-item {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+  .shop-item__info {
+    margin-right: 0;
+    min-width: 100%;
+    order: 3;
+  }
+  
+  .shop-item__price {
+    margin-right: 0;
+    text-align: left;
+  }
+}

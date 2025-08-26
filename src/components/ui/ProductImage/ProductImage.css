@@ -1,0 +1,12 @@
+.product-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.product-image__img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}

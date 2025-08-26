@@ -1,0 +1,95 @@
+/* Стили для главного компонента Store */
+.store {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Шапка магазина */
+.store__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+/* Заголовок магазина */
+.store__title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #2c5aa0;
+  margin: 0;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Основное содержимое магазина */
+.store__content {
+  min-height: 400px;
+}
+
+/* Анимация переключения между видами */
+.store__content > * {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Адаптивность для планшетов */
+@media (max-width: 1024px) {
+  .store {
+    padding: 16px;
+  }
+  
+  .store__header {
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+  }
+  
+  .store__title {
+    font-size: 28px;
+  }
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .store {
+    padding: 12px;
+  }
+  
+  .store__header {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+  
+  .store__title {
+    font-size: 24px;
+  }
+}
+
+/* Адаптивность для маленьких мобильных устройств */
+@media (max-width: 480px) {
+  .store {
+    padding: 8px;
+  }
+  
+  .store__header {
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+  }
+  
+  .store__title {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,27 @@
+/* Стили для представления списка */
+.list-view {
+  padding: 20px 0;
+}
+
+/* Заголовок раздела списка */
+.list-view__title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 20px 0;
+  text-align: center;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #4a90e2;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .list-view {
+    padding: 16px 0;
+  }
+  
+  .list-view__title {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+}

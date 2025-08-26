@@ -1,0 +1,91 @@
+/* Стили для карточки товара */
+.shop-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Эффект при наведении на карточку */
+.shop-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Заголовок карточки */
+.shop-card__title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  color: #333;
+  text-align: center;
+}
+
+/* Контейнер для изображения */
+.shop-card__image-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  min-height: 200px;
+}
+
+/* Изображение товара */
+.shop-card__image {
+  max-width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+/* Контейнер с информацией о товаре */
+.shop-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Цвет товара */
+.shop-card__color {
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+}
+
+/* Цена товара */
+.shop-card__price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2c5aa0;
+  text-align: center;
+}
+
+/* Кнопка добавления в корзину */
+.shop-card__button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 8px;
+}
+
+/* Эффект при наведении на кнопку */
+.shop-card__button:hover {
+  background: #357abd;
+}
+
+/* Активное состояние кнопки */
+.shop-card__button:active {
+  background: #2c5aa0;
+  transform: translateY(1px);
+}
